@@ -1,5 +1,5 @@
-# Roadmap
-## Milestone 2018-09-26
+# Release Notes
+## Release @2018-09-26
 ### TestNet 
 1. Ready for CLI or SDK usage.
 1. SQL Chain Explorer is ready.
