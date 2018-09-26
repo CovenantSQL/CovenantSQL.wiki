@@ -1,3 +1,4 @@
 ## Release Notes
-[Release Notes](./Release-Notes)
-[Test Net Quickstart](./TestNet-Quickstart)
+
+- [Release Notes](./Release-Notes)
+- [Test Net Quickstart](./TestNet-Quickstart)
