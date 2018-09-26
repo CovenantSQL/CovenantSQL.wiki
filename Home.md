@@ -1,1 +1,2 @@
-Welcome to the CovenantSQL wiki!
+## Release Notes
+[Release Notes](../Release-Notes)
