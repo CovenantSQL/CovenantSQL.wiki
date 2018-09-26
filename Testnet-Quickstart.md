@@ -1,5 +1,3 @@
-# Testnet Quickstart 
-
 ## Download CovenantSQL Tools
 
 Please download v0.0.1 release tools on [github](https://github.com/CovenantSQL/CovenantSQL/releases/tag/v0.0.1).
