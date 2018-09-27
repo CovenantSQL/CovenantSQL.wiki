@@ -22,7 +22,18 @@ Generated nonce.
 
 After running `idminer`, it will generate a configured file in `./conf`.
 
-## Get Your PTC on Faucet
+## Generate wallet address from private key
+
+Private key can be found in `./conf`.
+
+```bash
+$ idminer -tool addrgen -private ./conf/private.key
+Enter master key(default: ""):
+⏎
+wallet address: 4jXvNvPHKNPU8Sncz5u5F5WSGcgXmzC1g8RuAXTCJzLsbF9Dsf9
+```
+
+## Get your PTC on Faucet
 
 The faucet address: [CovenantSQL Testnet Faucet](https://testnet.covenantsql.io/).
 
@@ -42,13 +53,15 @@ Here, `1` refers that *one* node will be created for this database. `covenantsql
 
 ## Documents of CLI and SDK
 
+After creating a database, there are some documents and examples to help you build an application with our database.
+
 - CLI Document: [CLI README.md](https://github.com/CovenantSQL/CovenantSQL/blob/feature/faucet/cmd/cli/README.md)
 - SDK Document: [SDK README.md](https://github.com/CovenantSQL/CovenantSQL/blob/feature/faucet/client/README.md)
 - SDK Demos: [SDK Demos](https://github.com/CovenantSQL/CovenantSQL/tree/feature/faucet/client/_example)
 
 ## SQLChain Explorer
 
-Currently, the database on TestNet is permissionless. Which means that if you know the DSN (address) of a database, you can retrieve all modification history of the database and blocks information on blockchain through [Explorer](https://explorer.dbhub.org). 
+Currently, the database on TestNet is permissionless. Which means that if you know the DSN (address) of a database, you can retrieve all modification history of the database and blocks information on blockchain through [SQLChain Explorer](https://explorer.dbhub.org). 
 
 For more technique details of testnet, please visit:
 > [TestNet Release Notes](https://github.com/CovenantSQL/CovenantSQL/wiki/Release-Notes)
