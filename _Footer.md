@@ -1,0 +1,1 @@
+![CovenantSQL](https://github.com/CovenantSQL/CovenantSQL/blob/develop/logo/covenantsql_horizontal.png)
