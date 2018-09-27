@@ -26,7 +26,7 @@ After running `idminer`, it will generate a configured file on `./conf`.
 
 The faucet address: [CovenantSQL Testnet Faucet](https://testnet.covenantsql.io/).
 
-## Create Database Using `cli`
+## Create Database Using `CLI`
 
 ```bash
 $ covenantcli -config conf/config.yaml -create 1
@@ -38,11 +38,11 @@ INFO[0000]
 INFO[0000] the newly created database is: covenantsql://0e9103318821b027f35b96c4fd5562683543276b72c488966d616bfe0fe4d213  caller="main.go:297 main.main"
 ```
 
-Here, `1` refers that *one* node will be created for this database. `covenantsql://...` is a database address which is used by SDK and `CLI` to locate the database on the blockchain.
+Here, `1` refers that *one* node will be created for this database. `covenantsql://...` is a database address which is used by SDK and CLI to locate the database on the blockchain.
 
-## Document of `CLI` and SDK
+## Document of CLI and SDK
 
-- `CLI` document: [CLI README.md](https://github.com/CovenantSQL/CovenantSQL/blob/feature/faucet/cmd/cli/README.md)
+- CLI document: [CLI README.md](https://github.com/CovenantSQL/CovenantSQL/blob/feature/faucet/cmd/cli/README.md)
 - SDK document: [SDK README.md](https://github.com/CovenantSQL/CovenantSQL/blob/feature/faucet/client/README.md)
 - SDK Demos: [SDK Demos](https://github.com/CovenantSQL/CovenantSQL/tree/feature/faucet/client/_example)
 
