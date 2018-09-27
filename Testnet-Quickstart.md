@@ -37,6 +37,19 @@ wallet address: 4jXvNvPHKNPU8Sncz5u5F5WSGcgXmzC1g8RuAXTCJzLsbF9Dsf9
 
 The faucet address: [CovenantSQL Testnet Faucet](https://testnet.covenantsql.io/).
 
+Use `covenantcli` to check your wallet balance:
+```bash
+$ ./covenantcli -config conf/config.yaml -get-balance
+INFO[0000] 
+### Public Key ###
+0388954cf083bb6bb2b9c7248849b57c76326296fcc0d69764fc61eedb5b8d820c
+### Public Key ###
+  caller="privatekeystore.go:116 crypto/kms.InitLocalKeyPair"
+INFO[0000] stable coin balance is: 100                   caller="main.go:246 main.main"
+INFO[0000] covenant coin balance is: 0                   caller="main.go:247 main.main"
+```
+Here, I got **"stable coin balance is: 100"**.
+
 ## 4. Create database using `CLI`
 
 ```bash
