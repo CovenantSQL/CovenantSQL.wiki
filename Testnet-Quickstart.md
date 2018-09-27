@@ -20,7 +20,7 @@ Generating config file...
 Generated nonce.
 ```
 
-After running `idminer`, it will generate a configured file on `./conf`.
+After running `idminer`, it will generate a configured file in `./conf`.
 
 ## Get Your PTC on Faucet
 
