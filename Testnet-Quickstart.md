@@ -38,17 +38,17 @@ INFO[0000]
 INFO[0000] the newly created database is: covenantsql://0e9103318821b027f35b96c4fd5562683543276b72c488966d616bfe0fe4d213  caller="main.go:297 main.main"
 ```
 
-Here, `1` refers that *one* node will be created for this database. `covenantsql://...` is a database address which is used by SDK and `cli` to locate the database on blockchain.
+Here, `1` refers that *one* node will be created for this database. `covenantsql://...` is a database address which is used by SDK and `CLI` to locate the database on the blockchain.
 
-## Document of `cli` and SDK
+## Document of `CLI` and SDK
 
-- `cli` document: [CovenantSQL/README.md at feature/faucet · CovenantSQL/CovenantSQL · GitHub](https://github.com/CovenantSQL/CovenantSQL/blob/feature/faucet/cmd/cli/README.md)
-- SDK document: [CovenantSQL/README.md at feature/faucet · CovenantSQL/CovenantSQL · GitHub](https://github.com/CovenantSQL/CovenantSQL/blob/feature/faucet/client/README.md)
-- SDK Demos: [CovenantSQL/client/_example at feature/faucet · CovenantSQL/CovenantSQL](https://github.com/CovenantSQL/CovenantSQL/tree/feature/faucet/client/_example)
+- `CLI` document: [CLI README.md](https://github.com/CovenantSQL/CovenantSQL/blob/feature/faucet/cmd/cli/README.md)
+- SDK document: [SDK README.md](https://github.com/CovenantSQL/CovenantSQL/blob/feature/faucet/client/README.md)
+- SDK Demos: [SDK Demos](https://github.com/CovenantSQL/CovenantSQL/tree/feature/faucet/client/_example)
 
 ## SQLChain Explorer
 
-Currently the database on testnet is permissionless. Which means that if you know the DSN (address) of database, you can retrieve all modification history of the database and blocks information on blockchain through [Explorer](https://explorer.dbhub.org). 
+Currently, the database on TestNet is permissionless. Which means that if you know the DSN (address) of a database, you can retrieve all modification history of the database and blocks information on blockchain through [Explorer](https://explorer.dbhub.org). 
 
 For more technique details of testnet, please visit:
 > [TestNet Release Notes](https://github.com/CovenantSQL/CovenantSQL/wiki/Release-Notes)
