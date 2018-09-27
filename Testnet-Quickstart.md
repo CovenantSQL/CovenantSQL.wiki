@@ -2,7 +2,7 @@
 
 Please download v0.0.1 release tools on [github](https://github.com/CovenantSQL/CovenantSQL/releases/tag/v0.0.1).
 
-## Generate Configuration File with `idminer` to Connect Testnet
+## Generate config file with `idminer` to connect Testnet
 
 ```bash
 $ idminer -tool confgen
@@ -26,7 +26,7 @@ After running `idminer`, it will generate a configured file in `./conf`.
 
 The faucet address: [CovenantSQL Testnet Faucet](https://testnet.covenantsql.io/).
 
-## Create Database Using `CLI`
+## Create database using `CLI`
 
 ```bash
 $ covenantcli -config conf/config.yaml -create 1
@@ -40,10 +40,10 @@ INFO[0000] the newly created database is: covenantsql://0e9103318821b027f35b96c4
 
 Here, `1` refers that *one* node will be created for this database. `covenantsql://...` is a database address which is used by SDK and CLI to locate the database on the blockchain.
 
-## Document of CLI and SDK
+## Documents of CLI and SDK
 
-- CLI document: [CLI README.md](https://github.com/CovenantSQL/CovenantSQL/blob/feature/faucet/cmd/cli/README.md)
-- SDK document: [SDK README.md](https://github.com/CovenantSQL/CovenantSQL/blob/feature/faucet/client/README.md)
+- CLI Document: [CLI README.md](https://github.com/CovenantSQL/CovenantSQL/blob/feature/faucet/cmd/cli/README.md)
+- SDK Document: [SDK README.md](https://github.com/CovenantSQL/CovenantSQL/blob/feature/faucet/client/README.md)
 - SDK Demos: [SDK Demos](https://github.com/CovenantSQL/CovenantSQL/tree/feature/faucet/client/_example)
 
 ## SQLChain Explorer
