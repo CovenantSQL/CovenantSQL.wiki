@@ -68,9 +68,9 @@ Here, `1` refers that *one* node will be created for this database. `covenantsql
 
 After creating a database, there are some documents and examples to help you build an application with our database.
 
-- CLI Document: [CLI README.md](https://github.com/CovenantSQL/CovenantSQL/blob/feature/faucet/cmd/cli/README.md)
-- SDK Document: [SDK README.md](https://github.com/CovenantSQL/CovenantSQL/blob/feature/faucet/client/README.md)
-- SDK Demos: [SDK Demos](https://github.com/CovenantSQL/CovenantSQL/tree/feature/faucet/client/_example)
+- CLI Document: [CLI README.md](https://github.com/CovenantSQL/CovenantSQL/tree/develop/cmd/cli/README.md)
+- SDK Document: [SDK README.md](https://github.com/CovenantSQL/CovenantSQL/tree/develop/client/README.md)
+- SDK Demos: [SDK Demos](https://github.com/CovenantSQL/CovenantSQL/tree/develop/client/_example)
 
 ## 6. SQLChain Explorer
 
