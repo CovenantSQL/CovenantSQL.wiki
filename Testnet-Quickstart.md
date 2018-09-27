@@ -64,4 +64,5 @@ After creating a database, there are some documents and examples to help you bui
 Currently, the database on TestNet is permissionless. Which means that if you know the DSN (address) of a database, you can retrieve all modification history of the database and blocks information on blockchain through [SQLChain Explorer](https://explorer.dbhub.org). 
 
 For more technique details of testnet, please visit:
+
 > [TestNet Release Notes](https://github.com/CovenantSQL/CovenantSQL/wiki/Release-Notes)
