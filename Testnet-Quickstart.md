@@ -1,8 +1,8 @@
-## Download CovenantSQL Tools
+## 0. Download CovenantSQL Tools
 
 Please download v0.0.1 release tools on [github](https://github.com/CovenantSQL/CovenantSQL/releases/tag/v0.0.1).
 
-## Generate config file with `idminer` to connect Testnet
+## 1. Generate config file with `idminer` to connect Testnet
 
 ```bash
 $ idminer -tool confgen
@@ -22,7 +22,7 @@ Generated nonce.
 
 After running `idminer`, it will generate a configured file in `./conf`.
 
-## Generate wallet address from private key
+## 2. Generate wallet address from private key
 
 Private key can be found in `./conf`.
 
@@ -33,11 +33,11 @@ Enter master key(default: ""):
 wallet address: 4jXvNvPHKNPU8Sncz5u5F5WSGcgXmzC1g8RuAXTCJzLsbF9Dsf9
 ```
 
-## Get your PTC on Faucet
+## 3. Get your PTC on Faucet
 
 The faucet address: [CovenantSQL Testnet Faucet](https://testnet.covenantsql.io/).
 
-## Create database using `CLI`
+## 4. Create database using `CLI`
 
 ```bash
 $ covenantcli -config conf/config.yaml -create 1
@@ -51,7 +51,7 @@ INFO[0000] the newly created database is: covenantsql://0e9103318821b027f35b96c4
 
 Here, `1` refers that *one* node will be created for this database. `covenantsql://...` is a database address which is used by SDK and CLI to locate the database on the blockchain.
 
-## Documents of CLI and SDK
+## 5. Documents of CLI and SDK
 
 After creating a database, there are some documents and examples to help you build an application with our database.
 
@@ -59,7 +59,7 @@ After creating a database, there are some documents and examples to help you bui
 - SDK Document: [SDK README.md](https://github.com/CovenantSQL/CovenantSQL/blob/feature/faucet/client/README.md)
 - SDK Demos: [SDK Demos](https://github.com/CovenantSQL/CovenantSQL/tree/feature/faucet/client/_example)
 
-## SQLChain Explorer
+## 6. SQLChain Explorer
 
 Currently, the database on TestNet is permissionless. Which means that if you know the DSN (address) of a database, you can retrieve all modification history of the database and blocks information on blockchain through [SQLChain Explorer](https://explorer.dbhub.org). 
 
