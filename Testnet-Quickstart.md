@@ -1,6 +1,6 @@
 ## 0. Download CovenantSQL Tools
 
-Please latest release on [github](https://github.com/CovenantSQL/CovenantSQL/releases).
+Download latest release on [github](https://github.com/CovenantSQL/CovenantSQL/releases).
 
 ## 1. Generate config file with `idminer` to connect TestNet
 
