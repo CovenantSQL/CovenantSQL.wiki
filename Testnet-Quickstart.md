@@ -1,3 +1,13 @@
+[CovenantSQL](https://github.com/CovenantSQL/CovenantSQL/blob/develop/README.md) is a decentralized, crowdsourcing SQL database on blockchain with features:
+
+- **SQL**: most SQL-92 support.
+- **Decentralize**: decentralize with our consensus algorithm DH-RPC & Kayak.
+- **Privacy**: access with granted permission and Encryption Pass.
+- **Immutable**: query history in CovenantSQL is immutable and trackable.
+
+We believe [On the next Internet, everyone should have a complete **Data Rights**](https://medium.com/@covenant_labs/covenantsql-the-sql-database-on-blockchain-db027aaf1e0e)
+
+
 ## 0. Download CovenantSQL Tools
 
 Download latest release on [github](https://github.com/CovenantSQL/CovenantSQL/releases).
