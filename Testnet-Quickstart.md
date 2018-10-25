@@ -14,10 +14,10 @@ We believe [On the next Internet, everyone should have a complete **Data Rights*
 
 Download latest release on [github](https://github.com/CovenantSQL/CovenantSQL/releases).
 
-## 1. Generate config file with `idminer` to connect TestNet
+## 1. Generate config file with `cql-utils` to connect TestNet
 
 ```bash
-$ idminer -tool confgen
+$ cql-utils -tool confgen
 Generating key pair...
 Enter master key(press Enter for default: ""):
 ⏎
@@ -32,14 +32,14 @@ Generating config file...
 Generated nonce.
 ```
 
-After running `idminer`, it will generate a configured file in `./conf`.
+After running `cql-utils`, it will generate a configured file in `./conf`.
 
 ## 2. Generate wallet address from private key
 
 Private key can be found in `./conf`.
 
 ```bash
-$ idminer -tool addrgen -private ./conf/private.key
+$ cql-utils -tool addrgen -private ./conf/private.key
 Enter master key(default: ""):
 ⏎
 wallet address: 4jXvNvPHKNPU8Sncz5u5F5WSGcgXmzC1g8RuAXTCJzLsbF9Dsf9
