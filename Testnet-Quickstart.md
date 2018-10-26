@@ -52,11 +52,6 @@ The faucet address: [CovenantSQL Testnet Faucet](https://testnet.covenantsql.io/
 Use `cql` to check your wallet balance:
 ```bash
 $ cql -config conf/config.yaml -get-balance
-INFO[0000] 
-### Public Key ###
-0388954cf083bb6bb2b9c7248849b57c76326296fcc0d69764fc61eedb5b8d820c
-### Public Key ###
-  caller="privatekeystore.go:116 crypto/kms.InitLocalKeyPair"
 INFO[0000] stable coin balance is: 100                   caller="main.go:246 main.main"
 INFO[0000] covenant coin balance is: 0                   caller="main.go:247 main.main"
 ```
@@ -66,11 +61,6 @@ Here, I got **"stable coin balance is: 100"**.
 
 ```bash
 $ cql -config conf/config.yaml -create 1
-INFO[0000]
-### Public Key ###
-039bc931161383c994ab9b81e95ddc1494b0efeb1cb735bb91e1043a1d6b98ebfd
-### Public Key ###
-  caller="privatekeystore.go:116 crypto/kms.InitLocalKeyPair"
 INFO[0000] the newly created database is: covenantsql://0e9103318821b027f35b96c4fd5562683543276b72c488966d616bfe0fe4d213  caller="main.go:297 main.main"
 ```
 
