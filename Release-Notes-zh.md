@@ -1,6 +1,6 @@
 ## v0.0.3 Release Note
 
-[完整的****Changelog](https://github.com/CovenantSQL/CovenantSQL/compare/v0.0.2...v0.0.3)
+[完整的Changelog](https://github.com/CovenantSQL/CovenantSQL/compare/v0.0.2...v0.0.3)
 
 **主要进展**
 
