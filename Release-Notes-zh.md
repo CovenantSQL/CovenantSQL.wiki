@@ -1,3 +1,53 @@
+## v0.0.5 & v0.0.4 Release Note
+
+[完整的Changelog](https://github.com/CovenantSQL/CovenantSQL/compare/v0.0.3...v0.0.5)
+
+**主要进展**
+
+- 我们的新版`Kayak共识引擎`实现完成，在一个引擎中支持`区块链 + 分布式并发事务 + 强/最终一致性`
+  - [强一致性 Kayak](https://github.com/CovenantSQL/CovenantSQL/tree/develop/kayak)
+  - [最终一致性 Xenomint](https://github.com/CovenantSQL/CovenantSQL/tree/develop/xenomint)
+
+- 一个 FUSE 接口的，基于 CovenantSQL 的分布式文件系统的[预览版](https://github.com/CovenantSQL/CovenantSQL/tree/develop/cmd/cql-fuse)
+
+**进行中**
+
+- 精确到数据库列级别的 `RBAC 权限控制`，以及 `端到端`/`KeyServer 代理` 模式的加密
+- 面向时序大数据的 Sharding 支持
+- 优化 Xenomint 细节，继续提升性能
+- FUSE 的 Bug 修复
+
+**Bug修复:**
+
+- Stuck in 2pc inconsistent state error [\#56](https://github.com/CovenantSQL/CovenantSQL/issues/56)
+- Potential deadlock in testing [\#93](https://github.com/CovenantSQL/CovenantSQL/issues/93)
+
+**关闭的Issues:**
+
+- 用 cql 来查看你的钱包余额时出错 [\#111](https://github.com/CovenantSQL/CovenantSQL/issues/111)
+- Where can I find covenantsql.io/covenantsql\_adapter [\#53](https://github.com/CovenantSQL/CovenantSQL/issues/53)
+
+**合并的PR:**
+
+- Fix table name should add space in one test case. [\#128](https://github.com/CovenantSQL/CovenantSQL/pull/128) ([laodouya](https://github.com/laodouya))
+- Fix memory exhausting issue [\#127](https://github.com/CovenantSQL/CovenantSQL/pull/127) ([leventeliu](https://github.com/leventeliu))
+- Add block cache pruning [\#126](https://github.com/CovenantSQL/CovenantSQL/pull/126) ([leventeliu](https://github.com/leventeliu))
+- Utils/Profiler log field name wrong. [\#124](https://github.com/CovenantSQL/CovenantSQL/pull/124) ([laodouya](https://github.com/laodouya))
+- Add simple Pub Sub framework and fix bug during long march [\#122](https://github.com/CovenantSQL/CovenantSQL/pull/122) ([auxten](https://github.com/auxten))
+- Move client.conn.pCaller init in newConn [\#121](https://github.com/CovenantSQL/CovenantSQL/pull/121) ([auxten](https://github.com/auxten))
+- Fix broken BenchmarkMinerXXX add BenchmarkMinerTwo to travis [\#120](https://github.com/CovenantSQL/CovenantSQL/pull/120) ([auxten](https://github.com/auxten))
+- FUSE on CovenantSQL [\#119](https://github.com/CovenantSQL/CovenantSQL/pull/119) ([auxten](https://github.com/auxten))
+- Integration bench test support on exist database file. [\#118](https://github.com/CovenantSQL/CovenantSQL/pull/118) ([laodouya](https://github.com/laodouya))
+- Move HashSignVerifier definition to crypto package [\#117](https://github.com/CovenantSQL/CovenantSQL/pull/117) ([leventeliu](https://github.com/leventeliu))
+- Increase project test coverage and fix bugs in kayak [\#116](https://github.com/CovenantSQL/CovenantSQL/pull/116) ([xq262144](https://github.com/xq262144))
+- Fix invalid parent, and increate block producing period on main chain [\#115](https://github.com/CovenantSQL/CovenantSQL/pull/115) ([zeqing-guo](https://github.com/zeqing-guo))
+- A shard chain eventual consistency implementation [\#103](https://github.com/CovenantSQL/CovenantSQL/pull/103) ([leventeliu](https://github.com/leventeliu))
+- Fix loadChain failure, remove the lock in sync\(\) [\#114](https://github.com/CovenantSQL/CovenantSQL/pull/114) ([zeqing-guo](https://github.com/zeqing-guo))
+- Kayak performance improvement refactor [\#112](https://github.com/CovenantSQL/CovenantSQL/pull/112) ([xq262144](https://github.com/xq262144))
+- Fix index out of bound, refactor part of sqlchain code [\#110](https://github.com/CovenantSQL/CovenantSQL/pull/110) ([leventeliu](https://github.com/leventeliu))
+- Support lastInsertID/affectedRows in kayak [\#109](https://github.com/CovenantSQL/CovenantSQL/pull/109) ([xq262144](https://github.com/xq262144))
+
+
 ## v0.0.3 Release Note
 
 [完整的Changelog](https://github.com/CovenantSQL/CovenantSQL/compare/v0.0.2...v0.0.3)
