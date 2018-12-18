@@ -1,3 +1,36 @@
+## v0.0.6 Release Note
+[完整的Changelog](https://github.com/CovenantSQL/CovenantSQL/compare/v0.0.5...v0.0.6)
+
+**主要进展**
+
+- 我们对正在运行的数据库 Query 和网络 Session 做了生命周期绑定，确保当 Session 断开的时候相应的孤儿查询会被 Cancel
+- 在数据库连接串上增加连接从服务器的选项
+- CovenantSQL 现在有了一个 [Gitter 聊天室](https://gitter.im/CovenantSQL/CovenantSQL)，欢迎来交流
+
+**进行中**
+
+- 进行 Miner 宕机恢复的自动化严苛测试
+- 纯异步化的主链逻辑
+- Sharding 功能对于聚集函数支持的优化
+
+**Bug修复:**
+
+- 修复由于 Cloudflare.com 增加新的 DNSSEC 相关的 DNSKEY 导致 BP 初始化失败的问题
+
+**关闭的Issues:**
+
+- Could not run in docker based alpine image [\#134](https://github.com/CovenantSQL/CovenantSQL/issues/134)
+- Quickstart cli document 404 [\#97](https://github.com/CovenantSQL/CovenantSQL/issues/97)
+- Any plan to NodeJS support? [\#80](https://github.com/CovenantSQL/CovenantSQL/issues/80)
+
+**合并的PR:**
+
+- Add a Gitter chat badge to README.md [\#137](https://github.com/CovenantSQL/CovenantSQL/pull/137) ([gitter-badger](https://github.com/gitter-badger))
+- Add DSN options to enable SQL queries on follower nodes [\#136](https://github.com/CovenantSQL/CovenantSQL/pull/136) ([ggicci](https://github.com/ggicci))
+- If smux session dead, cancel the context passed to RPC through Envelope [\#133](https://github.com/CovenantSQL/CovenantSQL/pull/133) ([auxten](https://github.com/auxten))
+- Add new cloudflare.com DNSKEY [\#132](https://github.com/CovenantSQL/CovenantSQL/pull/132) ([auxten](https://github.com/auxten))
+- Prepare for auto bench in jenkins environment. [\#131](https://github.com/CovenantSQL/CovenantSQL/pull/131) ([laodouya](https://github.com/laodouya))
+
 ## v0.0.5 & v0.0.4 Release Note
 
 [完整的Changelog](https://github.com/CovenantSQL/CovenantSQL/compare/v0.0.3...v0.0.5)
