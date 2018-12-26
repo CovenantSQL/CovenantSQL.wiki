@@ -9,7 +9,6 @@
 
 We believe [On the next Internet, everyone should have a complete **Data Rights**](https://medium.com/@covenant_labs/covenantsql-the-sql-database-on-blockchain-db027aaf1e0e)
 
-
 ## 0. Download CovenantSQL Tools
 
 Download latest release on [github](https://github.com/CovenantSQL/CovenantSQL/releases).
@@ -50,21 +49,25 @@ wallet address: 4jXvNvPHKNPU8Sncz5u5F5WSGcgXmzC1g8RuAXTCJzLsbF9Dsf9
 The faucet address: [CovenantSQL Testnet Faucet](https://testnet.covenantsql.io/).
 
 Use `cql` to check your wallet balance:
+
 ```bash
 $ cql -config conf/config.yaml -get-balance
 INFO[0000] stable coin balance is: 100                   caller="main.go:246 main.main"
 INFO[0000] covenant coin balance is: 0                   caller="main.go:247 main.main"
 ```
+
 Here, I got **"stable coin balance is: 100"**.
+
+If you want more PTC for a longer time testing or using, please contact [webmaster@covenantsql.io](mailto:webmaster@covenantsql.io).
 
 ## 4. Create database using `CLI`
 
 ```bash
-$ cql -config conf/config.yaml -create 1
-INFO[0000] the newly created database is: covenantsql://0e9103318821b027f35b96c4fd5562683543276b72c488966d616bfe0fe4d213  caller="main.go:297 main.main"
+$ cql -config conf/config.yaml -create '{"TargetMiners": ["1a7b0959bbd0d0ec529278a61c0056c277bffe75b2646e1699b46b10a90210be"]}'
+INFO[0000] the newly created database is: "covenantsql://0a10b74439f2376d828c9a70fd538dac4b69e0f4065424feebc0f5dbc8b34872?use_follower=false&use_leader=true"
 ```
 
-Here, `1` refers that *one* node will be created for this database. `covenantsql://...` is a database address which is used by SDK and CLI to locate the database on the blockchain.
+Here, `TargetMiners` includes all miners that agree to be your miners. You can get miners from [CovenantSQL Testnet Faucet](https://testnet.covenantsql.io/). After applying for PTC on Faucet, we will distribute a miner to you for testing. `covenantsql://...` is a database address which is used by SDK and CLI to locate the database on the blockchain.
 
 ## 5. Documents of CLI and SDK
 
