@@ -60,6 +60,8 @@ Here, I got **"stable coin balance is: 100"**.
 
 If you want more PTC for a longer time testing or using, please contact [webmaster@covenantsql.io](mailto:webmaster@covenantsql.io).
 
+For bussiness cooperators, we distribute PTC for you.
+
 ## 4. Create database using `CLI`
 
 ```bash
@@ -67,7 +69,7 @@ $ cql -config conf/config.yaml -create '{"TargetMiners": ["1a7b0959bbd0d0ec52927
 INFO[0000] the newly created database is: "covenantsql://0a10b74439f2376d828c9a70fd538dac4b69e0f4065424feebc0f5dbc8b34872?use_follower=false&use_leader=true"
 ```
 
-Here, `TargetMiners` includes all miners that agree to be your miners. You can get miners from [CovenantSQL Testnet Faucet](https://testnet.covenantsql.io/). After applying for PTC on Faucet, we will distribute a miner to you for testing. `covenantsql://...` is a database address which is used by SDK and CLI to locate the database on the blockchain.
+Here, `TargetMiners` includes all miners that agree to be your miners. `covenantsql://...` is a database address which is used by SDK and CLI to locate the database on the blockchain.
 
 ## 5. Documents of CLI and SDK
 
