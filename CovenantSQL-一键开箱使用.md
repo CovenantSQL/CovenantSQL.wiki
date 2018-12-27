@@ -21,7 +21,7 @@ $ make docker
 $ make start
 ```
 
-后续的所有命令，wd 都是在 clone 的 CovenantSQL 源码目录中
+后续的所有命令，工作目录默认都是在 clone 的 CovenantSQL 源码目录中，可以执行`export COVENANTSQL_ROOT=$PWD`存为环境变量
 
 ##### 检查运行状态
 
@@ -130,15 +130,14 @@ COVENANTSQL_PRIVATE_KEY=${COVENANTSQL_ROOT}/test/service/node_c/admin.test.coven
 COVENANTSQL_PROXY_PEM=${COVENANTSQL_ROOT}/test/service/node_c/admin.test.covenantsql.io.pem ./main.py
 ```
 
-执行结果如下（因为使用了 Java JDBC Driver插入了一行数据，这里可以看到两行数据）
+执行结果如下
 
 ```shell
 create table
 insert sample data
-affected rows: 1, lastrowid: 2
+affected rows: 1, lastrowid: 1
 select data from the table
-(1, '2018-11-07T16:01:17Z', 'Apple', 'appleisdelicious')
-(2, '2018-11-07T16:10:29Z', 'Apple', 'appleisdelicious')
+(1, '2018-12-27T07:05:33Z', 'Apple', 'appleisdelicious')
 ```
 
 退出 pipenv
