@@ -144,7 +144,7 @@ select data from the table
 退出 pipenv
 
 ```shell
-(python-demos-d0igWVYT) $ deactive
+(python-demos-d0igWVYT) $ deactivate
 $
 ```
 
