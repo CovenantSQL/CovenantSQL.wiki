@@ -85,4 +85,4 @@ INFO[0000] the newly created database is: "covenantsql://0a10b74439f2376d828c9a7
 
 更多的测试网技术支持，请访问:
 
-> [TestNet 发行日志](https://github.com/CovenantSQL/CovenantSQL/wiki/Release-Notes)
+> [TestNet 发行日志](https://github.com/CovenantSQL/CovenantSQL/wiki/Release-Notes-zh)
