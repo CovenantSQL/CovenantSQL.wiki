@@ -17,6 +17,7 @@ Docker-Compose：https://docs.docker.com/compose/install/
 ```shell
 $ git clone https://github.com/CovenantSQL/CovenantSQL
 $ cd CovenantSQL
+$ make docker
 $ make start
 ```
 
