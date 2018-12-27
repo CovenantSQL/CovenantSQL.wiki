@@ -76,7 +76,7 @@ INFO[0000] the newly created database is: "covenantsql://0a10b74439f2376d828c9a7
 创建好数据库后，您可以参考以下文档和示例，以便更快的使用CovenantSQL来开发应用。
 
 - [CLI 文档](https://github.com/CovenantSQL/CovenantSQL/tree/develop/cmd/cql/README.md)
-- [SDK 文档](https://github.com/CovenantSQL/CovenantSQL/tree/develop/client/README.md)
+- [SDK 文档](https://github.com/CovenantSQL/CovenantSQL/tree/develop/client/README-zh.md)
 - [SDK 示例](https://github.com/CovenantSQL/CovenantSQL/tree/develop/client/_example)
 
 ## 6. SQLChain 浏览器
