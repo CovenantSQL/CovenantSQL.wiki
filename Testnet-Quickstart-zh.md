@@ -3,9 +3,9 @@
 [CovenantSQL](https://github.com/CovenantSQL/CovenantSQL/blob/develop/README-zh.md) 是一个基于区块链技术的去中心化众筹式 SQL 数据库，并具备以下特点：
 
 1. **SQL**: 支持 SQL-92 标准
-1. **去中心化**: 基于独有的高效共识算法 DH-RPC 和 Kayak 实现的中心化
-1. **隐私**: 通过加密和授权许可进行访问
-1. **不可篡改**: CovenantSQL 中的查询历史记录是不可变且可跟踪的
+2. **去中心化**: 基于独有的高效共识算法 DH-RPC 和 Kayak 实现的中心化
+3. **隐私**: 通过加密和授权许可进行访问
+4. **不可篡改**: CovenantSQL 中的查询历史记录是不可变且可跟踪的
 
 我们相信 [在下一个互联网时代，每个人都应该有完整的**数据权利**](https://medium.com/@covenant_labs/covenantsql-the-sql-database-on-blockchain-db027aaf1e0e)
 
@@ -75,7 +75,7 @@ INFO[0000] the newly created database is: "covenantsql://0a10b74439f2376d828c9a7
 
 创建好数据库后，您可以参考以下文档和示例，以便更快的使用CovenantSQL来开发应用。
 
-- [CLI 文档](https://github.com/CovenantSQL/CovenantSQL/tree/develop/cmd/cql/README.md)
+- [CLI 文档](https://github.com/CovenantSQL/CovenantSQL/tree/develop/cmd/cql/README-zh.md)
 - [SDK 文档](https://github.com/CovenantSQL/CovenantSQL/tree/develop/client/README-zh.md)
 - [SDK 示例](https://github.com/CovenantSQL/CovenantSQL/tree/develop/client/_example)
 
