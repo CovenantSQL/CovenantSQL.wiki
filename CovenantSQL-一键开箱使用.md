@@ -95,48 +95,9 @@ co:0a255f136520a2bc6a29055a619ec4f72c2c80fa600daf73b1caa375946ea0e4=> \q
 $ 
 ```
 
-#### 使用 Java/Python Driver 操作 CovenantSQL
+#### 使用 Python Driver 操作 CovenantSQL
 
-当前 Java/Python Driver 需要依赖  ```covenantsql_adapter``` 服务使用，使用前确保 `covenantsql_adapter` 服务运行正常
-
-##### Java JDBC Driver 使用
-
-**需要使用 maven 编译 java-connector
-
-```shell
-$ git clone https://github.com/CovenantSQL/covenant-connector
-$ cd covenant-connector/covenantsql-java-connector
-$ mvn package -Dmaven.test.skip=true
-```
-
-编译后将会得到 3 个编译 jar 结果
-
-```shell
-$ ls -l target/*.jar
-target/covenantsql-java-connector-1.0-SNAPSHOT-jar-with-dependencies.jar
-target/covenantsql-java-connector-1.0-SNAPSHOT-shaded.jar
-target/covenantsql-java-connector-1.0-SNAPSHOT.jar
-```
-
-Driver 提供了一个简单的 Example 测试
-
-Example 源码在 `./src/main/java/io/covenantsql/connector/example/Example.java` 
-
-使用 dsn 串中的 host 部分 ```0a255f136520a2bc6a29055a619ec4f72c2c80fa600daf73b1caa375946ea0e4``` 设置为 `COVENANTSQL_DATABASE` 这个 property 来测试 example
-
-```shell
-$ java -DCOVENANTSQL_DATABASE=0a255f136520a2bc6a29055a619ec4f72c2c80fa600daf73b1caa375946ea0e4 -cp target/covenantsql-java-connector-1.0-SNAPSHOT-jar-with-dependencies.jar io.covenantsql.connector.example.Example
-```
-
-可以看到插入和查询的结果
-
-```shell
-[main] INFO io.covenantsql.connector.CovenantDriver - covenantsql driver registered
-Build url: jdbc:covenantsql://127.0.0.1:11105/0a255f136520a2bc6a29055a619ec4f72c2c80fa600daf73b1caa375946ea0e4
-Connecting to database...
-Creating statement...
-ID: 1, Email: Apple, Password: appleisdelicious, Time: 00:01:17
-```
+当前 Python Driver 需要依赖  ```covenantsql_adapter``` 服务使用，使用前确保 `covenantsql_adapter` 服务运行正常
 
 ##### Python Driver 使用
 
