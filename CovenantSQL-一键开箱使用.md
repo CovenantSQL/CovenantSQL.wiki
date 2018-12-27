@@ -48,6 +48,8 @@ covenantsql_observer        ./docker-entry.sh -listen  ...   Up      4661/tcp, 0
 
 #### 使用 CovenantSQL
 
+注：cql 命令暂时只支持linux环境执行
+
 ##### 创建数据库
 
 创建一个单节点的数据库实例，可以将 create 的参数调整为 2 或者最多至 3（当前一键部署只部署了 3 个miner 节点，只能支持最多 3 节点的实例）
