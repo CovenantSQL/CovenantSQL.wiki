@@ -73,7 +73,7 @@ $ ./cql -config ./test/service/node_c/config.yaml -dsn covenantsql://0a255f13652
 
 ```shell
 INFO[0000] connecting to "covenantsql://0a255f136520a2bc6a29055a619ec4f72c2c80fa600daf73b1caa375946ea0e4"
-Connected with driver covenantsql (feature/kayakPerformance-a6e183ed-20181107003651)
+Connected with driver covenantsql (develop)
 Type "help" for help.
 
 co:0a255f136520a2bc6a29055a619ec4f72c2c80fa600daf73b1caa375946ea0e4=>
@@ -150,7 +150,7 @@ $
 
 #### 使用 MySQL Client（version <=5.7）操作 CovenantSQL
 
-**当前只支持 version <=5.7 的 MySQL Client 访问，且依赖 `covenantsql_mysql_adapter` 服务使用，使用前确保 `covenantsql_mysql_adapter` 服务运行正常
+**当前只支持 version <=5.7** 的 MySQL Client 访问，且依赖 `covenantsql_mysql_adapter` 服务使用，使用前确保 `covenantsql_mysql_adapter` 服务运行正常
 
 ```shell
 $ mysql -h127.0.0.1 -P11107 -uroot -pcalvin -D0a255f136520a2bc6a29055a619ec4f72c2c80fa600daf73b1caa375946ea0e4
