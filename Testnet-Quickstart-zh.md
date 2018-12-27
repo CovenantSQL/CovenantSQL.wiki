@@ -1,6 +1,6 @@
 # CovenantSQL 测试网快速入门
 
-[CovenantSQL](https://github.com/CovenantSQL/CovenantSQL/blob/develop/README.md) 是一个基于区块链技术的去中心化众筹式 SQL 数据库，并具备以下特点：
+[CovenantSQL](https://github.com/CovenantSQL/CovenantSQL/blob/develop/README-zh.md) 是一个基于区块链技术的去中心化众筹式 SQL 数据库，并具备以下特点：
 
 1. **SQL**: 支持 SQL-92 标准
 1. **去中心化**: 基于独有的高效共识算法 DH-RPC 和 Kayak 实现的中心化
