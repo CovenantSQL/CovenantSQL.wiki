@@ -4,7 +4,7 @@
 
 [v0.4.0 下载链接](https://github.com/CovenantSQL/CovenantSQL/tree/v0.4.0) (2019-02-25)
 
-[Full Changelog](https://github.com/CovenantSQL/CovenantSQL/compare/v0.0.6...v0.4.0)
+[完整的 Changelog](https://github.com/CovenantSQL/CovenantSQL/compare/v0.0.6...v0.4.0)
 
 **主要进展**
 
