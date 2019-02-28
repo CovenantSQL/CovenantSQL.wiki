@@ -31,7 +31,7 @@ Generating config file...
 Generated nonce.
 ```
 
-After running `cql-utils`, it will generate a configured file in `~/.cql/`.
+After running `cql-utils`, it will generate a configured file in `~/.cql/` where is the default config path.
 
 ## 2. Generate wallet address from private key
 
