@@ -20,7 +20,7 @@ $ cql-utils -tool confgen
 Generating key pair...
 Enter master key(press Enter for default: ""):
 ⏎
-Private key file: conf/private.key
+Private key file: ~/.cql/private.key
 Public key's hex: 02296ea73240dcd69d2b3f1fb754c8debdf68c62147488abb10165428667ec8cbd
 Generated key pair.
 Generating nonce...
@@ -31,14 +31,14 @@ Generating config file...
 Generated nonce.
 ```
 
-After running `cql-utils`, it will generate a configured file in `./conf`.
+After running `cql-utils`, it will generate a configured file in `~/.cql/`.
 
 ## 2. Generate wallet address from private key
 
-Private key can be found in `./conf`.
+The private key can be found in `~/.cql/`.
 
 ```bash
-$ cql-utils -tool addrgen -private ./conf/private.key
+$ cql-utils -tool addrgen -private ~/.cql/private.key
 Enter master key(default: ""):
 ⏎
 wallet address: 4jXvNvPHKNPU8Sncz5u5F5WSGcgXmzC1g8RuAXTCJzLsbF9Dsf9
@@ -46,12 +46,12 @@ wallet address: 4jXvNvPHKNPU8Sncz5u5F5WSGcgXmzC1g8RuAXTCJzLsbF9Dsf9
 
 ## 3. Get your PTC on Faucet
 
-The faucet address: [CovenantSQL Testnet Faucet](https://testnet.covenantsql.io/).
+Reply to the [topic](https://explorer.dbhub.org/forum/#/t/2) with your wallet address, we will distribute PTC for you. 
 
 Use `cql` to check your wallet balance:
 
 ```bash
-$ cql -config conf/config.yaml -get-balance
+$ cql -get-balance
 INFO[0000] stable coin balance is: 100                   caller="main.go:246 main.main"
 INFO[0000] covenant coin balance is: 0                   caller="main.go:247 main.main"
 ```
@@ -60,16 +60,16 @@ Here, I got **"stable coin balance is: 100"**.
 
 If you want more PTC for a longer time testing or using, please contact [webmaster@covenantsql.io](mailto:webmaster@covenantsql.io).
 
-For bussiness cooperators, we distribute PTC for you.
+For business cooperators, we distribute PTC for you.
 
-## 4. Create database using `CLI`
+## 4. Create a database using `CLI`
 
 ```bash
-$ cql -config conf/config.yaml -create '{"TargetMiners": ["1a7b0959bbd0d0ec529278a61c0056c277bffe75b2646e1699b46b10a90210be"]}'
-INFO[0000] the newly created database is: "covenantsql://0a10b74439f2376d828c9a70fd538dac4b69e0f4065424feebc0f5dbc8b34872?use_follower=false&use_leader=true"
+$ cql -create 2
+INFO[0000] the newly created database is: "covenantsql://0a10b74439f2376d828c9a70fd538dac4b69e0f4065424feebc0f5dbc8b34872"
 ```
 
-Here, `TargetMiners` includes all miners that agree to be your miners. `covenantsql://...` is a database address which is used by SDK and CLI to locate the database on the blockchain.
+Here, `covenantsql://...` is a database address which is used by SDK and CLI to locate the database on the blockchain.
 
 ## 5. Documents of CLI and SDK
 
