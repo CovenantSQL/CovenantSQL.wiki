@@ -46,7 +46,7 @@ wallet address: 4jXvNvPHKNPU8Sncz5u5F5WSGcgXmzC1g8RuAXTCJzLsbF9Dsf9
 
 ## 3. Get your PTC on Faucet
 
-Reply to the [topic](https://demo.covenantsql.io/forum/#/t/2) with your wallet address, we will distribute PTC for you. 
+Reply to the [GitHub Issue](https://github.com/CovenantSQL/CovenantSQL/issues/283) with your wallet address, we will distribute PTC for you. 
 
 Use `cql` to check your wallet balance:
 
